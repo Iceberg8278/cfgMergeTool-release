@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 打包产物（用 build.bat 重新生成）
+/build/
+/cfgmerge.exe
+
+# 点「示例」时在本机生成的用例
+/用例/
+
+# 首次运行自动下载的依赖
+/.runtime/

@@ -1,0 +1,7 @@
+Run-Windows.bat text eol=crlf
+Run-Linux binary
+launcher/*.txt text eol=crlf
+launcher/*.sh text eol=lf
+launcher/*.lock text eol=lf
+# GitHub writes the commit into this file when it makes a ZIP: how the updater knows which version a ZIP is
+launcher/version.txt text eol=lf export-subst
